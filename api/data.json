@@ -11,8 +11,8 @@
     },
     {
       "label": "Active records",
-      "value": "7",
-      "delta": "+3"
+      "value": "100",
+      "delta": "100 seeded"
     },
     {
       "label": "Workflow steps",
@@ -28,30 +28,1003 @@
   "records": [
     {
       "id": "greengrid-1",
-      "title": "Weekend HVAC spike",
+      "title": "Weekend HVAC spike #001",
       "status": "Anomaly confidence",
       "owner": "Energy monitor",
-      "score": 92,
+      "score": 42,
       "trend": "High attention",
-      "updated": "8 min ago"
+      "updated": "8 min ago",
+      "demoSeed": true
     },
     {
       "id": "greengrid-2",
-      "title": "Lighting schedule fix",
+      "title": "Lighting schedule fix #002",
       "status": "Savings estimate",
       "owner": "Action board",
-      "score": 80,
+      "score": 49,
       "trend": "In progress",
-      "updated": "19 min ago"
+      "updated": "13 min ago",
+      "demoSeed": true
     },
     {
       "id": "greengrid-3",
-      "title": "Carbon report ready",
+      "title": "Carbon report ready #003",
       "status": "Owner assignment",
       "owner": "Impact dashboard",
+      "score": 56,
+      "trend": "Ready",
+      "updated": "18 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-4",
+      "title": "Weekend HVAC spike #004",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 63,
+      "trend": "High attention",
+      "updated": "23 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-5",
+      "title": "Lighting schedule fix #005",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 70,
+      "trend": "In progress",
+      "updated": "28 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-6",
+      "title": "Carbon report ready #006",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 77,
+      "trend": "Ready",
+      "updated": "33 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-7",
+      "title": "Weekend HVAC spike #007",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 84,
+      "trend": "High attention",
+      "updated": "38 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-8",
+      "title": "Lighting schedule fix #008",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 91,
+      "trend": "In progress",
+      "updated": "43 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-9",
+      "title": "Carbon report ready #009",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 98,
+      "trend": "Ready",
+      "updated": "48 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-10",
+      "title": "Weekend HVAC spike #010",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 48,
+      "trend": "High attention",
+      "updated": "53 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-11",
+      "title": "Lighting schedule fix #011",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 55,
+      "trend": "In progress",
+      "updated": "58 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-12",
+      "title": "Carbon report ready #012",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 62,
+      "trend": "Ready",
+      "updated": "63 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-13",
+      "title": "Weekend HVAC spike #013",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 69,
+      "trend": "High attention",
+      "updated": "68 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-14",
+      "title": "Lighting schedule fix #014",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 76,
+      "trend": "In progress",
+      "updated": "73 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-15",
+      "title": "Carbon report ready #015",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 83,
+      "trend": "Ready",
+      "updated": "78 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-16",
+      "title": "Weekend HVAC spike #016",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 90,
+      "trend": "High attention",
+      "updated": "83 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-17",
+      "title": "Lighting schedule fix #017",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 97,
+      "trend": "In progress",
+      "updated": "88 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-18",
+      "title": "Carbon report ready #018",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 47,
+      "trend": "Ready",
+      "updated": "93 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-19",
+      "title": "Weekend HVAC spike #019",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 54,
+      "trend": "High attention",
+      "updated": "98 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-20",
+      "title": "Lighting schedule fix #020",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 61,
+      "trend": "In progress",
+      "updated": "103 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-21",
+      "title": "Carbon report ready #021",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
       "score": 68,
       "trend": "Ready",
-      "updated": "30 min ago"
+      "updated": "108 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-22",
+      "title": "Weekend HVAC spike #022",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 75,
+      "trend": "High attention",
+      "updated": "113 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-23",
+      "title": "Lighting schedule fix #023",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 82,
+      "trend": "In progress",
+      "updated": "118 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-24",
+      "title": "Carbon report ready #024",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 89,
+      "trend": "Ready",
+      "updated": "123 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-25",
+      "title": "Weekend HVAC spike #025",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 96,
+      "trend": "High attention",
+      "updated": "128 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-26",
+      "title": "Lighting schedule fix #026",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 46,
+      "trend": "In progress",
+      "updated": "133 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-27",
+      "title": "Carbon report ready #027",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 53,
+      "trend": "Ready",
+      "updated": "138 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-28",
+      "title": "Weekend HVAC spike #028",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 60,
+      "trend": "High attention",
+      "updated": "143 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-29",
+      "title": "Lighting schedule fix #029",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 67,
+      "trend": "In progress",
+      "updated": "148 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-30",
+      "title": "Carbon report ready #030",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 74,
+      "trend": "Ready",
+      "updated": "153 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-31",
+      "title": "Weekend HVAC spike #031",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 81,
+      "trend": "High attention",
+      "updated": "158 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-32",
+      "title": "Lighting schedule fix #032",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 88,
+      "trend": "In progress",
+      "updated": "163 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-33",
+      "title": "Carbon report ready #033",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 95,
+      "trend": "Ready",
+      "updated": "168 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-34",
+      "title": "Weekend HVAC spike #034",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 45,
+      "trend": "High attention",
+      "updated": "173 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-35",
+      "title": "Lighting schedule fix #035",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 52,
+      "trend": "In progress",
+      "updated": "178 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-36",
+      "title": "Carbon report ready #036",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 59,
+      "trend": "Ready",
+      "updated": "183 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-37",
+      "title": "Weekend HVAC spike #037",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 66,
+      "trend": "High attention",
+      "updated": "188 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-38",
+      "title": "Lighting schedule fix #038",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 73,
+      "trend": "In progress",
+      "updated": "193 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-39",
+      "title": "Carbon report ready #039",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 80,
+      "trend": "Ready",
+      "updated": "198 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-40",
+      "title": "Weekend HVAC spike #040",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 87,
+      "trend": "High attention",
+      "updated": "203 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-41",
+      "title": "Lighting schedule fix #041",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 94,
+      "trend": "In progress",
+      "updated": "208 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-42",
+      "title": "Carbon report ready #042",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 44,
+      "trend": "Ready",
+      "updated": "213 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-43",
+      "title": "Weekend HVAC spike #043",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 51,
+      "trend": "High attention",
+      "updated": "218 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-44",
+      "title": "Lighting schedule fix #044",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 58,
+      "trend": "In progress",
+      "updated": "223 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-45",
+      "title": "Carbon report ready #045",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 65,
+      "trend": "Ready",
+      "updated": "228 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-46",
+      "title": "Weekend HVAC spike #046",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 72,
+      "trend": "High attention",
+      "updated": "233 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-47",
+      "title": "Lighting schedule fix #047",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 79,
+      "trend": "In progress",
+      "updated": "238 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-48",
+      "title": "Carbon report ready #048",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 86,
+      "trend": "Ready",
+      "updated": "243 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-49",
+      "title": "Weekend HVAC spike #049",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 93,
+      "trend": "High attention",
+      "updated": "248 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-50",
+      "title": "Lighting schedule fix #050",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 43,
+      "trend": "In progress",
+      "updated": "253 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-51",
+      "title": "Carbon report ready #051",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 50,
+      "trend": "Ready",
+      "updated": "258 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-52",
+      "title": "Weekend HVAC spike #052",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 57,
+      "trend": "High attention",
+      "updated": "263 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-53",
+      "title": "Lighting schedule fix #053",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 64,
+      "trend": "In progress",
+      "updated": "268 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-54",
+      "title": "Carbon report ready #054",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 71,
+      "trend": "Ready",
+      "updated": "273 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-55",
+      "title": "Weekend HVAC spike #055",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 78,
+      "trend": "High attention",
+      "updated": "278 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-56",
+      "title": "Lighting schedule fix #056",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 85,
+      "trend": "In progress",
+      "updated": "283 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-57",
+      "title": "Carbon report ready #057",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 92,
+      "trend": "Ready",
+      "updated": "288 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-58",
+      "title": "Weekend HVAC spike #058",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 42,
+      "trend": "High attention",
+      "updated": "293 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-59",
+      "title": "Lighting schedule fix #059",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 49,
+      "trend": "In progress",
+      "updated": "298 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-60",
+      "title": "Carbon report ready #060",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 56,
+      "trend": "Ready",
+      "updated": "303 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-61",
+      "title": "Weekend HVAC spike #061",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 63,
+      "trend": "High attention",
+      "updated": "308 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-62",
+      "title": "Lighting schedule fix #062",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 70,
+      "trend": "In progress",
+      "updated": "313 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-63",
+      "title": "Carbon report ready #063",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 77,
+      "trend": "Ready",
+      "updated": "318 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-64",
+      "title": "Weekend HVAC spike #064",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 84,
+      "trend": "High attention",
+      "updated": "323 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-65",
+      "title": "Lighting schedule fix #065",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 91,
+      "trend": "In progress",
+      "updated": "328 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-66",
+      "title": "Carbon report ready #066",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 98,
+      "trend": "Ready",
+      "updated": "333 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-67",
+      "title": "Weekend HVAC spike #067",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 48,
+      "trend": "High attention",
+      "updated": "338 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-68",
+      "title": "Lighting schedule fix #068",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 55,
+      "trend": "In progress",
+      "updated": "343 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-69",
+      "title": "Carbon report ready #069",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 62,
+      "trend": "Ready",
+      "updated": "348 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-70",
+      "title": "Weekend HVAC spike #070",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 69,
+      "trend": "High attention",
+      "updated": "353 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-71",
+      "title": "Lighting schedule fix #071",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 76,
+      "trend": "In progress",
+      "updated": "358 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-72",
+      "title": "Carbon report ready #072",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 83,
+      "trend": "Ready",
+      "updated": "363 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-73",
+      "title": "Weekend HVAC spike #073",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 90,
+      "trend": "High attention",
+      "updated": "368 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-74",
+      "title": "Lighting schedule fix #074",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 97,
+      "trend": "In progress",
+      "updated": "373 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-75",
+      "title": "Carbon report ready #075",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 47,
+      "trend": "Ready",
+      "updated": "378 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-76",
+      "title": "Weekend HVAC spike #076",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 54,
+      "trend": "High attention",
+      "updated": "383 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-77",
+      "title": "Lighting schedule fix #077",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 61,
+      "trend": "In progress",
+      "updated": "388 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-78",
+      "title": "Carbon report ready #078",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 68,
+      "trend": "Ready",
+      "updated": "393 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-79",
+      "title": "Weekend HVAC spike #079",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 75,
+      "trend": "High attention",
+      "updated": "398 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-80",
+      "title": "Lighting schedule fix #080",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 82,
+      "trend": "In progress",
+      "updated": "403 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-81",
+      "title": "Carbon report ready #081",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 89,
+      "trend": "Ready",
+      "updated": "408 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-82",
+      "title": "Weekend HVAC spike #082",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 96,
+      "trend": "High attention",
+      "updated": "413 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-83",
+      "title": "Lighting schedule fix #083",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 46,
+      "trend": "In progress",
+      "updated": "418 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-84",
+      "title": "Carbon report ready #084",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 53,
+      "trend": "Ready",
+      "updated": "423 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-85",
+      "title": "Weekend HVAC spike #085",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 60,
+      "trend": "High attention",
+      "updated": "428 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-86",
+      "title": "Lighting schedule fix #086",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 67,
+      "trend": "In progress",
+      "updated": "433 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-87",
+      "title": "Carbon report ready #087",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 74,
+      "trend": "Ready",
+      "updated": "438 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-88",
+      "title": "Weekend HVAC spike #088",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 81,
+      "trend": "High attention",
+      "updated": "443 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-89",
+      "title": "Lighting schedule fix #089",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 88,
+      "trend": "In progress",
+      "updated": "448 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-90",
+      "title": "Carbon report ready #090",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 95,
+      "trend": "Ready",
+      "updated": "453 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-91",
+      "title": "Weekend HVAC spike #091",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 45,
+      "trend": "High attention",
+      "updated": "458 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-92",
+      "title": "Lighting schedule fix #092",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 52,
+      "trend": "In progress",
+      "updated": "463 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-93",
+      "title": "Carbon report ready #093",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 59,
+      "trend": "Ready",
+      "updated": "468 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-94",
+      "title": "Weekend HVAC spike #094",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 66,
+      "trend": "High attention",
+      "updated": "473 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-95",
+      "title": "Lighting schedule fix #095",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 73,
+      "trend": "In progress",
+      "updated": "478 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-96",
+      "title": "Carbon report ready #096",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 80,
+      "trend": "Ready",
+      "updated": "483 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-97",
+      "title": "Weekend HVAC spike #097",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 87,
+      "trend": "High attention",
+      "updated": "488 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-98",
+      "title": "Lighting schedule fix #098",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 94,
+      "trend": "In progress",
+      "updated": "493 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-99",
+      "title": "Carbon report ready #099",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 44,
+      "trend": "Ready",
+      "updated": "498 min ago",
+      "demoSeed": true
+    },
+    {
+      "id": "greengrid-100",
+      "title": "Weekend HVAC spike #100",
+      "status": "Monthly impact",
+      "owner": "Savings lab",
+      "score": 51,
+      "trend": "High attention",
+      "updated": "503 min ago",
+      "demoSeed": true
     }
   ],
   "workflow": [
