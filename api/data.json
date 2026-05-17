@@ -1,0 +1,96 @@
+{
+  "product": "GreenGrid",
+  "category": "Building Energy Monitor",
+  "backend": "GitHub Pages static JSON endpoint plus localStorage write simulation.",
+  "generatedBy": "Simone Govender",
+  "metrics": [
+    {
+      "label": "Priority score",
+      "value": "86%",
+      "delta": "+12%"
+    },
+    {
+      "label": "Active records",
+      "value": "7",
+      "delta": "+3"
+    },
+    {
+      "label": "Workflow steps",
+      "value": "4",
+      "delta": "mapped"
+    },
+    {
+      "label": "Local saves",
+      "value": "on",
+      "delta": "browser"
+    }
+  ],
+  "records": [
+    {
+      "id": "greengrid-1",
+      "title": "Weekend HVAC spike",
+      "status": "Anomaly confidence",
+      "owner": "Energy monitor",
+      "score": 92,
+      "trend": "High attention",
+      "updated": "8 min ago"
+    },
+    {
+      "id": "greengrid-2",
+      "title": "Lighting schedule fix",
+      "status": "Savings estimate",
+      "owner": "Action board",
+      "score": 80,
+      "trend": "In progress",
+      "updated": "19 min ago"
+    },
+    {
+      "id": "greengrid-3",
+      "title": "Carbon report ready",
+      "status": "Owner assignment",
+      "owner": "Impact dashboard",
+      "score": 68,
+      "trend": "Ready",
+      "updated": "30 min ago"
+    }
+  ],
+  "workflow": [
+    {
+      "step": 1,
+      "title": "Anomaly confidence",
+      "detail": "GreenGrid uses anomaly confidence to support energy monitor decisions for facility teams and sustainability leads."
+    },
+    {
+      "step": 2,
+      "title": "Savings estimate",
+      "detail": "GreenGrid uses savings estimate to support action board decisions for facility teams and sustainability leads."
+    },
+    {
+      "step": 3,
+      "title": "Owner assignment",
+      "detail": "GreenGrid uses owner assignment to support impact dashboard decisions for facility teams and sustainability leads."
+    },
+    {
+      "step": 4,
+      "title": "Monthly impact",
+      "detail": "GreenGrid uses monthly impact to support savings lab decisions for facility teams and sustainability leads."
+    }
+  ],
+  "activity": [
+    {
+      "title": "Make anomalies actionable",
+      "time": "1h",
+      "kind": "Anomaly confidence"
+    },
+    {
+      "title": "Tie energy data to savings",
+      "time": "2h",
+      "kind": "Savings estimate"
+    },
+    {
+      "title": "Help teams assign ownership",
+      "time": "3h",
+      "kind": "Owner assignment"
+    }
+  ]
+}
